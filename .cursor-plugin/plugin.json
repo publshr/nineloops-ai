@@ -1,0 +1,10 @@
+{
+  "name": "nineloops",
+  "version": "1.0.0",
+  "description": "Your team's tasks, projects, docs, chat and time in nineloops, as you, under your workspace's rules.",
+  "author": { "name": "PUBLSHR LTD (nineloops)" },
+  "homepage": "https://nineloops.ae/support/connect-ai-assistants",
+  "repository": "https://github.com/publshr/nineloops-ai",
+  "keywords": ["productivity", "project-management", "tasks", "docs", "crm", "mcp"],
+  "logo": "assets/logo.png"
+}
