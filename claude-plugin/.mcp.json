@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "nineloops": { "type": "http", "url": "https://mcp.nineloops.ae/mcp" }
+  }
+}

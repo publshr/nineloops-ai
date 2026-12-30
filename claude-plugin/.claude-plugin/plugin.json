@@ -1,0 +1,12 @@
+{
+  "name": "nineloops",
+  "displayName": "nineloops",
+  "version": "1.0.0",
+  "description": "Read and update your team's tasks, projects, docs, chat, time, CRM and finance in nineloops. If you allow changes, it can also send messages, publish posts, delete items and change who has access, as you.",
+  "author": { "name": "PUBLSHR LTD", "url": "https://nineloops.ae" },
+  "homepage": "https://nineloops.ae",
+  "repository": "https://github.com/publshr/nineloops-ai",
+  "privacyPolicyUrl": "https://nineloops.ae/privacy",
+  "license": "MIT",
+  "keywords": ["tasks", "projects", "docs", "crm", "time tracking"]
+}
