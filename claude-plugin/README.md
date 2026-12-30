@@ -1,7 +1,5 @@
 # nineloops
 
-![nineloops](assets/logo.png)
-
 [nineloops](https://nineloops.ae) is the workspace where a team runs its work: tasks, projects, docs, chat, time, CRM, finance and social. This plugin connects Claude to your nineloops workspace and adds skills for the work people do there most.
 
 You need a nineloops account. When you connect, you sign in on nineloops and choose one workspace, and whether Claude may only read or also make changes.
@@ -38,4 +36,4 @@ Claude works with your own nineloops permissions, in the one workspace you chose
 
 ## License
 
-The files in this plugin are under the MIT License. The nineloops name and logo belong to PUBLSHR LTD and are not covered by it.
+The files in this plugin are under the MIT License. The nineloops name and brand belong to PUBLSHR LTD and are not covered by it.
